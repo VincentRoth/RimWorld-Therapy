@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Этап терапии: начальное состояние -->
+  <TherapyRelieved.stages.0.label>мои проблемы были услышаны</TherapyRelieved.stages.0.label>
+  <TherapyRelieved.stages.0.description>Я смог(ла) выговориться и поделиться своим гневом и тревогами.</TherapyRelieved.stages.0.description>
+
+</LanguageData>

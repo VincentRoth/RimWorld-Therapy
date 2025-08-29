@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+    <!-- Основная информация о должности -->
+    <Therapist.label>Психотерапевт</Therapist.label>
+    
+    <!-- Описание профессии -->
+    <Therapist.description>Помогает колонистам справиться с травмами и зависимостями.</Therapist.description>
+    
+    <!-- Краткое обозначение -->
+    <Therapist.labelShort>Психотерапевт</Therapist.labelShort>
+    
+    <!-- Метка для колониста -->
+    <Therapist.pawnLabel>Психотерапевт</Therapist.pawnLabel>
+    
+    <!-- Действие в процессе работы -->
+    <Therapist.gerundLabel>Консультирование</Therapist.gerundLabel>
+    
+    <!-- Основное действие -->
+    <Therapist.verb>Консультировать</Therapist.verb>
+
+</LanguageData>

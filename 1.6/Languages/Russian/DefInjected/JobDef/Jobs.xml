@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Строки, связанные с терапией -->
+  <ReceiveTherapy.reportString>ожидает терапии.</ReceiveTherapy.reportString>
+  <PerformTherapy.reportString>проводит консультацию с TargetB.</PerformTherapy.reportString>
+
+</LanguageData>
