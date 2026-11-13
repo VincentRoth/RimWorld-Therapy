@@ -1,0 +1,31 @@
+C:\Rimworld Modding\!Repos\!Test17\Therapy\bin\Release\net10.0\Therapy.deps.json
+C:\Rimworld Modding\!Repos\!Test17\Therapy\bin\Release\net10.0\Therapy.dll
+C:\Rimworld Modding\!Repos\!Test17\Therapy\bin\Release\net10.0\Therapy.pdb
+C:\Rimworld Modding\!Repos\!Test17\Therapy\bin\Release\net10.0\Assembly-CSharp.dll
+C:\Rimworld Modding\!Repos\!Test17\Therapy\bin\Release\net10.0\UnityStubs.dll
+C:\Rimworld Modding\!Repos\!Test17\Therapy\bin\Release\net10.0\Waylith.dll
+C:\Rimworld Modding\!Repos\!Test17\Therapy\bin\Release\net10.0\com.rlabrecque.steamworks.net.dll
+C:\Rimworld Modding\!Repos\!Test17\Therapy\bin\Release\net10.0\Waylith.UnityCompat.dll
+C:\Rimworld Modding\!Repos\!Test17\Therapy\obj\Release\net10.0\Therapy.csproj.AssemblyReference.cache
+C:\Rimworld Modding\!Repos\!Test17\Therapy\obj\Release\net10.0\Therapy.GeneratedMSBuildEditorConfig.editorconfig
+C:\Rimworld Modding\!Repos\!Test17\Therapy\obj\Release\net10.0\Therapy.csproj.CoreCompileInputs.cache
+C:\Rimworld Modding\!Repos\!Test17\Therapy\obj\Release\net10.0\Therapy.csproj.Up2Date
+C:\Rimworld Modding\!Repos\!Test17\Therapy\obj\Release\net10.0\Therapy.dll
+C:\Rimworld Modding\!Repos\!Test17\Therapy\obj\Release\net10.0\refint\Therapy.dll
+C:\Rimworld Modding\!Repos\!Test17\Therapy\obj\Release\net10.0\Therapy.pdb
+C:\Rimworld Modding\!Repos\!Test17\Therapy\obj\Release\net10.0\ref\Therapy.dll
+C:\Codex\Therapy\mod\Source\bin\Release\net10.0\Therapy.deps.json
+C:\Codex\Therapy\mod\Source\bin\Release\net10.0\Therapy.dll
+C:\Codex\Therapy\mod\Source\bin\Release\net10.0\Therapy.pdb
+C:\Codex\Therapy\mod\Source\bin\Release\net10.0\Assembly-CSharp.dll
+C:\Codex\Therapy\mod\Source\bin\Release\net10.0\UnityStubs.dll
+C:\Codex\Therapy\mod\Source\bin\Release\net10.0\Waylith.dll
+C:\Codex\Therapy\mod\Source\bin\Release\net10.0\com.rlabrecque.steamworks.net.dll
+C:\Codex\Therapy\mod\Source\obj\Release\net10.0\Therapy.csproj.AssemblyReference.cache
+C:\Codex\Therapy\mod\Source\obj\Release\net10.0\Therapy.GeneratedMSBuildEditorConfig.editorconfig
+C:\Codex\Therapy\mod\Source\obj\Release\net10.0\Therapy.csproj.CoreCompileInputs.cache
+C:\Codex\Therapy\mod\Source\obj\Release\net10.0\Therapy.csproj.Up2Date
+C:\Codex\Therapy\mod\Source\obj\Release\net10.0\Therapy.dll
+C:\Codex\Therapy\mod\Source\obj\Release\net10.0\refint\Therapy.dll
+C:\Codex\Therapy\mod\Source\obj\Release\net10.0\Therapy.pdb
+C:\Codex\Therapy\mod\Source\obj\Release\net10.0\ref\Therapy.dll

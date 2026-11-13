@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Терапия (действия терапевта) -->
+  <Therapy.label>Проводить терапию колонистам</Therapy.label>
+  <Therapy.verb>Проводить терапию</Therapy.verb>
+  <Therapy.gerund>Проведение терапии</Therapy.gerund>
+
+  <!-- Приём терапии (действия пациента) -->
+  <ReceiveTherapy.label>Ожидать терапевта</ReceiveTherapy.label>
+  <ReceiveTherapy.verb>Ожидать терапевта</ReceiveTherapy.verb>
+  <ReceiveTherapy.gerund>Ожидание терапевта</ReceiveTherapy.gerund>
+
+</LanguageData>

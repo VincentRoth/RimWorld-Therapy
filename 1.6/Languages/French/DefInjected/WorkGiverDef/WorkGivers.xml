@@ -6,7 +6,8 @@
   <Therapy.gerund>écoute</Therapy.gerund>
 
   <ReceiveTherapy.label>consulter le psychologue</ReceiveTherapy.label>
-  <ReceiveTherapy.verbconsulter</ReceiveTherapy.verb>
+  <!-- Keep the verb in a valid XML element so the translation file can load. -->
+  <ReceiveTherapy.verb>consulter</ReceiveTherapy.verb>
   <ReceiveTherapy.gerund>consulte le psychologue</ReceiveTherapy.gerund>
 
 </LanguageData>

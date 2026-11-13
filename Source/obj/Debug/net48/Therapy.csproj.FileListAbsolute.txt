@@ -1,0 +1,9 @@
+C:\Users\conse\Desktop\Therapy\Therapy\bin\Debug\net48\Therapy.dll
+C:\Users\conse\Desktop\Therapy\Therapy\bin\Debug\net48\Therapy.pdb
+C:\Users\conse\Desktop\Therapy\Therapy\bin\Debug\net48\0Harmony.dll
+C:\Users\conse\Desktop\Therapy\Therapy\obj\Debug\net48\Therapy.csproj.AssemblyReference.cache
+C:\Users\conse\Desktop\Therapy\Therapy\obj\Debug\net48\Therapy.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\conse\Desktop\Therapy\Therapy\obj\Debug\net48\Therapy.csproj.CoreCompileInputs.cache
+C:\Users\conse\Desktop\Therapy\Therapy\obj\Debug\net48\Therapy.csproj.Up2Date
+C:\Users\conse\Desktop\Therapy\Therapy\obj\Debug\net48\Therapy.dll
+C:\Users\conse\Desktop\Therapy\Therapy\obj\Debug\net48\Therapy.pdb

@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <!-- Кушетка -->
+  <CommandThingSetPatientsLabel>Назначить пациентов</CommandThingSetPatientsLabel>
+  <CommandBedSetPatientsDesc>Назначить эту кушетку конкретным колонистам. Если никто не назначен, её может использовать любой.</CommandBedSetPatientsDesc>
+  <NeedsChair>Требуется наличие стула поблизости для использования.</NeedsChair>
+  
+  <!-- Пациент -->
+  <ReceiveTherapyReport>Проходит консультацию</ReceiveTherapyReport>
+  <CounseledTooltip>На консультации ({0})</CounseledTooltip>
+  
+</LanguageData>

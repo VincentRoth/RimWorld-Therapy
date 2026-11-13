@@ -3,3 +3,18 @@
 1.0.1 - 7/1/2025 - removed unneeded news content
 
 1.0.2 - 8/29/2025 - added Russian translation, thanks Tkhakiro!
+
+1.0.3 - 9/27/2026 - updated to 1.7
+
+1.0.4 - 10/22/2026
+
+- Restored the patient-assignment button on therapy couches.
+- Fixed repeated path restarts when a therapy couch is occupied.
+- Prevented ending an old counseling session from dismissing a patient's new therapy job.
+- Fixed errors when a patient cannot gain the therapy relief thought.
+- Fixed therapy continuing to treat memories that have been removed.
+- Fixed stale therapy need after treatment or switching saves, and reduced memory-selection allocations.
+- Fixed therapy orders checking the wrong couch or ignoring patient assignments.
+- Fixed therapists choosing the wrong patient or overlooking another usable chair nearby.
+- Improved therapy couch lookup efficiency and handling of removed couches.
+- Fixed malformed French and German translation files. (1.6 and 1.7)
