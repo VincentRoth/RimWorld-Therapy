@@ -3,11 +3,11 @@
 
   <!-- TherapyCouch -->
 
-  <TherapyCouch.label>canapé de psychologue</TherapyCouch.label>
-  <TherapyCouch.description>Un type de banc partiellement rembourré, assez confortable pour se détendre mais ne pas s'endormir.</TherapyCouch.description>
-  <Blueprint_TherapyCouch.label>canapé de psychologue (plan)</Blueprint_TherapyCouch.label>
-  <Frame_TherapyCouch.label>canapé de psychologue (construction)</Frame_TherapyCouch.label>
-  <Frame_TherapyCouch.description>Un type de banc partiellement rembourré, assez confortable pour se détendre mais ne pas s'endormir.</Frame_TherapyCouch.description>
+  <TherapyCouch.label>divan de thérapie</TherapyCouch.label>
+  <TherapyCouch.description>Une sorte de banc partiellement rembourré, assez confortable pour se détendre, mais pas pour s'endormir.</TherapyCouch.description>
+  <Blueprint_TherapyCouch.label>divan de thérapie (plan)</Blueprint_TherapyCouch.label>
+  <Frame_TherapyCouch.label>divan de thérapie (construction)</Frame_TherapyCouch.label>
+  <Frame_TherapyCouch.description>Une sorte de banc partiellement rembourré, assez confortable pour se détendre, mais pas pour s'endormir.</Frame_TherapyCouch.description>
 
 
 </LanguageData>

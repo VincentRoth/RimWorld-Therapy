@@ -1,13 +1,13 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <Therapy.label>écoute et conseille les colons</Therapy.label>
-  <Therapy.verb>écouter</Therapy.verb>
-  <Therapy.gerund>écoute</Therapy.gerund>
+  <Therapy.label>conseiller les colons</Therapy.label>
+  <Therapy.verb>conseiller</Therapy.verb>
+  <Therapy.gerund>conseille</Therapy.gerund>
 
-  <ReceiveTherapy.label>consulter le psychologue</ReceiveTherapy.label>
+  <ReceiveTherapy.label>attendre la thérapie</ReceiveTherapy.label>
   <!-- Keep the verb in a valid XML element so the translation file can load. -->
-  <ReceiveTherapy.verb>consulter</ReceiveTherapy.verb>
-  <ReceiveTherapy.gerund>consulte le psychologue</ReceiveTherapy.gerund>
+  <ReceiveTherapy.verb>attendre</ReceiveTherapy.verb>
+  <ReceiveTherapy.gerund>attend la thérapie</ReceiveTherapy.gerund>
 
 </LanguageData>

@@ -3,10 +3,11 @@
 
   <!-- Couch -->
   <CommandThingSetPatientsLabel>Définir les patients</CommandThingSetPatientsLabel>
-  <CommandBedSetPatientsDesc>Attribuez ce canapé à des colons spécifiques. Si personne n'est affecté, tout le monde peut l'utiliser.</CommandBedSetPatientsDesc>
+  <CommandBedSetPatientsDesc>Attribuer ce divan à des colons précis. Si personne n'y est attribué, tout le monde peut l'utiliser.</CommandBedSetPatientsDesc>
+  <NeedsChair>Nécessite une chaise à proximité pour être utilisable.</NeedsChair>
   
   <!-- Patient -->
-  <ReceiveTherapyReport>a consulté.</ReceiveTherapyReport>
-  <CounseledTooltip>a consulté ({0})</CounseledTooltip>
+  <ReceiveTherapyReport>En thérapie.</ReceiveTherapyReport>
+  <CounseledTooltip>En thérapie ({0})</CounseledTooltip>
   
 </LanguageData>
